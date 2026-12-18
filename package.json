@@ -34,7 +34,7 @@
   "dependencies": {
     "browser-sync": "^2.29.1",
     "c12": "^3.0.4",
-    "glob": "^11.0.3",
+    "glob": "^14.0.6",
     "gulp": "^4.0.2",
     "gulp-concat": "^2.6.1",
     "gulp-consolidate": "^0.2.0",
